@@ -1,0 +1,44 @@
+#include <stdio.h>
+
+int main() {
+    int choice;
+    double input, result;
+
+    printf("Unit Converter\n");
+    printf("1. Celsius to Fahrenheit\n");
+    printf("2. Fahrenheit to Celsius\n");
+    printf("3. Kilometers to Miles\n");
+    printf("4. Miles to Kilometers\n");
+    printf("Enter your choice: ");
+    scanf("%d", &choice);
+
+    switch (choice) {
+        case 1:
+            printf("Enter temperature in Celsius: ");
+            scanf("%lf", &input);
+            result = (input * 9/5) + 32;
+            printf("Fahrenheit: %.2lf\n", result);
+            break;
+        case 2:
+            printf("Enter temperature in Fahrenheit: ");
+            scanf("%lf", &input);
+            result = (input - 32) * 5/9;
+            printf("Celsius: %.2lf\n", result);
+            break;
+        case 3:
+            printf("Enter distance in Kilometers: ");
+            scanf("%lf", &input);
+            result = input * 0.621371;
+            printf("Miles: %.2lf\n", result);
+            break;
+        case 4:
+            printf("Enter distance in Miles: ");
+            scanf("%lf", &input);
+            result = input / 0.621371;
+            printf("Kilometers: %.2lf\n", result);
+            break;
+        default:
+            printf("Invalid choice!\n");
+    }
+    return 0;
+}
